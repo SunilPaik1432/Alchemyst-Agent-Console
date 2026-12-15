@@ -1,0 +1,48 @@
+*{box-sizing:border-box}
+body{margin:0;color:#162b3e;background:#f6f8fa;font:15px/1.55 "Segoe UI",Arial,sans-serif;--edge:#dbe3ea;--ink:#08766e}
+button,textarea,input,select{font:inherit;color:inherit}
+button{border:0;background:none;cursor:pointer;padding:0}
+button:disabled{opacity:.5;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #139a90;outline-offset:-2px}
+header,.brand,nav,nav button,.byline,.toolhead,.toolhead small,form,header button{display:flex;align-items:center;gap:10px}
+header{height:64px;padding:0 3%;background:#112439;color:white;gap:22px}
+.brand{font-size:19px;font-weight:650;letter-spacing:-.5px}
+.brand svg{stroke:#62e0c6;stroke-width:3}
+.title{border-left:1px solid #445465;padding-left:22px;color:#cadaea}
+[data-status]{margin-left:auto;color:#ffcf89;font-size:13px}
+[data-status]:before{content:"";display:inline-block;background:currentColor;width:7px;height:7px;border-radius:50%;margin-right:7px}
+.online{color:#8aefd5}
+main{display:flex;height:calc(100dvh - 64px)}
+.chat,aside{display:flex;flex-direction:column;min-width:0}
+.chat{flex:1}
+.log{flex:1;overflow:auto;scrollbar-gutter:stable both-edges;overflow-anchor:none}
+article,.progress,.welcome,form{width:min(90%,740px);margin-inline:auto}
+article{padding-top:32px}
+.prompt{display:block;margin-left:auto;padding:12px 19px;background:#deefec;color:#164946;border-radius:16px 16px 3px 16px;max-width:90%;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere}
+.byline{margin:26px 0 12px;font-weight:650}
+.byline svg,.welcome svg{color:var(--ink)}
+.byline small,footer,.progress,.welcome p{color:#586c7f;font-weight:400}
+.text,.error,.tool{display:block;width:100%;text-align:left;overflow-wrap:anywhere}
+.text,.error{white-space:pre-wrap;font-size:16px;line-height:1.65}
+.error{color:#b23642}
+[data-active=true]{outline:2px solid #169486;outline-offset:4px;border-radius:6px}
+.tool{background:white;border:1px solid #cddbe1;border-radius:12px;margin:18px 0;overflow:hidden;box-shadow:0 2px 5px #182b4010}
+.toolhead{font-weight:600;padding:11px 16px;background:#eff6f7;color:#184951}
+.toolhead small{margin-left:auto;color:var(--ink);gap:5px}
+.payload{display:grid;grid-template-columns:88px 1fr;padding:10px 16px;border-top:1px solid #e6edf0;font-size:13px;color:#52697a}
+.payload code{white-space:pre-wrap;color:#243757;max-height:145px;overflow:auto}
+.progress{font-size:13px;padding:12px 0;color:var(--ink)}
+form{background:white;border:1px solid #c8d5de;box-shadow:0 4px 20px #182c4209;padding:15px;border-radius:16px;margin-top:16px}
+form:focus-within{border-color:var(--ink)}
+textarea{flex:1;resize:none;border:none;outline:none;min-width:0}
+form button{display:grid;place-items:center;background:var(--ink);color:white;width:38px;height:38px;border-radius:12px}
+footer{text-align:center;font:12px/1.5 monospace;padding:12px}
+.welcome{margin-top:16vh;text-align:center}
+h1{font-size:28px;letter-spacing:-.8px;margin:10px 0}
+.welcome button,.return{background:white;border:1px solid var(--edge);margin:5px;padding:9px 13px;border-radius:10px;font-size:14px}
+.welcome button:hover,.tool:hover{border-color:var(--ink)}
+aside{width:clamp(380px,35%,600px);background:white;border-left:1px solid var(--edge)}
+nav{padding:0 20px;gap:24px;border-bottom:1px solid var(--edge)}
+nav button{height:56px;border-bottom:3px solid transparent;font-size:14px;font-weight:600;color:#586c7f}
+nav button[aria-pressed=true]{color:var(--ink);border-color:currentColor}
+@media(max-width:780px){main{flex-direction:column}aside{width:100%;height:46%;border-top:1px solid var(--edge)}.chat{min-height:0}.title{display:none}.welcome{margin-top:20px}footer{font-size:10px;padding:5px}form{padding:6px;margin-top:5px}nav button{height:40px}}

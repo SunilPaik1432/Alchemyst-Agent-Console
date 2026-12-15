@@ -1,0 +1,32 @@
+.root, .list { flex: 1; min-height: 0; min-width: 0; }
+.root { display: flex; flex-direction: column; color: #18283d; background: white; }
+.filters { display: flex; gap: 8px; padding: 14px; border-bottom: 1px solid #e3e9ed; }
+.filters label, .filters select {
+  display: flex; align-items: center; gap: 7px; border: 1px solid #dce3e8;
+  border-radius: 7px; padding: 0 9px; min-width: 0; height: 34px;
+  font-size: 12px; color: #46576c; background: #f8fafb;
+}
+.filters label { flex: 1; }
+.filters label:focus-within { outline: 2px solid #14847f; }
+.filters input { font: inherit; color: inherit; border: none; outline: none; background: transparent; width: 100%; min-width: 0; padding: 0; }
+.filters select { max-width: 42%; cursor: pointer; }
+.list { overflow: auto; scrollbar-gutter: stable; overflow-anchor: none; }
+.list p { padding: 24px; color: #67758a; text-align: center; font-size: 13px; }
+.entry {
+  display: grid; align-items: center; grid-template-columns: 16px minmax(0,1fr) 16px;
+  gap: 11px; padding: 0 15px; text-align: left; width: 100%; height: 65px; cursor: pointer;
+  background: transparent; border: none; border-radius: 0; border-bottom: 1px solid #ebeff1;
+  color: inherit; outline-offset: -3px;
+}
+.entry:hover { background: #f6f8fb; }
+.entry[aria-current=true] { background: #ebfaf7; box-shadow: inset 3px 0 #0c8a7e; }
+.entry small { display: block; font: 600 11px/18px monospace; color: #52627a; }
+.entry b { font-weight: 400; color: #64748b; margin-left: 4px; }
+.entry strong { display: block; font: 500 13px/21px system-ui; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.entry svg { color: #08796e; }
+.entry[data-type^=TOOL] :is(svg,small) { color: #7253aa; }
+.entry[data-type=TOOL_RESULT] { padding-left: 30px; }
+.entry[data-type=ERROR] :is(svg,small) { color: #b23a2a; }
+.entry svg:last-child { color: #697b8b; }
+.entry[aria-expanded=true] svg:last-child { transform: rotate(90deg); }
+.details { background: #f6f8fa; font: 12px/1.6 monospace; white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; padding: 12px 16px; max-height: 210px; overflow: auto; }
